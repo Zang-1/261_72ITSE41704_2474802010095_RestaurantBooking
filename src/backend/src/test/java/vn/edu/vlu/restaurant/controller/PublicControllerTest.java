@@ -59,6 +59,15 @@ class PublicControllerTest extends ApiTestSupport {
 
         mockMvc.perform(get("/api/public/slots").param("date", tomorrow().toString()).param("partySize", "0"))
                 .andExpect(status().isBadRequest());
+
+        // only the half-hour slots the guest website offers, 11:00 to 21:00
+        for (String outside : new String[] {"08:00", "10:30", "21:30", "23:00", "19:15"}) {
+            book(2, outside, null)
+                    .andExpect(status().isBadRequest())
+                    .andExpect(jsonPath("$.fieldErrors.startTime").value("Online bookings are every half hour from 11:00 to 21:00"));
+        }
+        book(2, "11:00", null).andExpect(status().isCreated());
+        book(2, "21:00", null).andExpect(status().isCreated());
     }
 
     @Test
