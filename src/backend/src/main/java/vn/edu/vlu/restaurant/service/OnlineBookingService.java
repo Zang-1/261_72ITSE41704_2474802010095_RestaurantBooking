@@ -59,6 +59,12 @@ public class OnlineBookingService {
     }
 
     public OnlineBookingResponse book(OnlineBookingRequest request) {
+        LocalTime start = request.startTime();
+        // the website offers only these slots; a direct API call must not book outside them
+        if (start.isBefore(FIRST_SLOT) || start.isAfter(LAST_SLOT)
+                || start.getMinute() % SLOT_MINUTES != 0 || start.getSecond() != 0 || start.getNano() != 0) {
+            throw new InvalidInputException("startTime", "Online bookings are every half hour from 11:00 to 21:00");
+        }
         List<TableResponse> tables = reservationService.searchAvailableTables(
                 new AvailabilityQuery(request.date(), request.startTime(), request.partySize()));
         String note = request.note() == null || request.note().isBlank()
