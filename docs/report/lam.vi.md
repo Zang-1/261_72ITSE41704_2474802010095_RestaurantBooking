@@ -388,7 +388,7 @@ Giống bảng của Giang. Phân hệ của Lâm không thêm thư viện nào.
 
 | Thành viên | Kỹ năng kỹ thuật | Kỹ năng chuyên môn | Kinh nghiệm thực tế |
 |---|---|---|---|
-| Tăng Thoại Lâm | Ánh xạ đơn gọi món, các dòng món, phiếu bếp và lịch sử trạng thái bằng JPA; khóa bi quan trên đơn và khóa lạc quan (`version`) trên từng món của phiếu; chuyển sơ đồ trạng thái món trên phiếu thành một phương thức `changeStatus`; kiểm thử API bằng MockMvc; màn hình React hỏi lại server mỗi 2-3 giây | Làm việc trên nhánh tính năng với pull request được nhóm trưởng review; ghi kết quả kiểm thử thật kèm ngày; giữ báo cáo, sơ đồ và ảnh màn hình khớp với mã nguồn sau mỗi lần merge | Buổi phỏng vấn cho thấy nhà hàng đã dùng ứng dụng gọi món, nhưng ứng dụng không liên kết với bàn hay hóa đơn, và món hết hàng được báo bằng lời. Điều đó khiến nút báo hết hàng và mối liên kết giữa bàn Có khách, đơn gọi món và hóa đơn trở thành cốt lõi của phân hệ |
+| Tăng Thoại Lâm | Ánh xạ đơn gọi món, các dòng món, phiếu bếp và lịch sử trạng thái bằng JPA; khóa bi quan trên đơn và khóa lạc quan (`version`) trên từng món của phiếu; chuyển sơ đồ trạng thái món trên phiếu thành một phương thức `changeStatus`; kiểm thử API bằng MockMvc; màn hình React hỏi lại server mỗi 2-3 giây | Làm việc trên nhánh tính năng với pull request; ghi kết quả kiểm thử thật kèm ngày; giữ báo cáo, sơ đồ và ảnh màn hình khớp với mã nguồn sau mỗi lần merge | Buổi phỏng vấn cho thấy nhà hàng đã dùng ứng dụng gọi món, nhưng ứng dụng không liên kết với bàn hay hóa đơn, và món hết hàng được báo bằng lời. Điều đó khiến nút báo hết hàng và mối liên kết giữa bàn Có khách, đơn gọi món và hóa đơn trở thành cốt lõi của phân hệ |
 
 ## Các dòng phụ lục của Lâm
 
